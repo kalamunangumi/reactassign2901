@@ -1,7 +1,7 @@
 import './App.css'
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
 import HomeDisplay from './pages/Home';
+import Navbar from './components/Navbar'
+import Footer from './components/Footer';
 
 const navbarLinks = {
   Home:  <a href='home.html'>Home</a>,
@@ -9,7 +9,7 @@ const navbarLinks = {
   Contact: <a href='contact.html'>Contact</a>,
 };
 
-const footerLinks = {
+const footerMessage = {
   FooterMessage: "@copyright"
 }
 
@@ -41,9 +41,7 @@ function App() {
   return (
     <>
     <div>
-      <Navbar Home={navbarLinks.Home} About={navbarLinks.About} Contact={navbarLinks.Contact}/>
-      <HomeDisplay learners = {learners}/>
-      <Footer Message={footerLinks.FooterMessage} />
+      <HomeDisplay learners = {learners} footerMessage={footerMessage.FooterMessage} navbarLinks = {navbarLinks}/>
     </div>
     </>
 
